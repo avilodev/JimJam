@@ -1,0 +1,7 @@
+# Discord Music Bot — Python dependencies (2025)
+# Install with: pip install -r requirements.txt
+
+discord.py>=2.4.0
+yt-dlp[default]      # includes yt-dlp-ejs for JS runtime support
+PyNaCl               # required for voice support in discord.py
+spotipy              # Spotify API client (playlist/track metadata)
